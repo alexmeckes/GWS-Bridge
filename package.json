@@ -1,0 +1,9 @@
+{
+  "name": "gws-bridge",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "bin": {
+    "gws-bridge": "./gws-bridge.mjs"
+  }
+}
